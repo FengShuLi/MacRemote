@@ -1,0 +1,16 @@
+[Unit]
+Description=Mac Remote Relay Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/mac-remote-relay
+Environment=PORT=8787
+# 可选：设置全局中转密钥，留空则只校验每台电脑自己的访问密码
+# Environment=RELAY_SECRET=your-secret-here
+ExecStart=/usr/bin/node /opt/mac-remote-relay/server.js
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

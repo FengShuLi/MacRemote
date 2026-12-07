@@ -1,0 +1,6 @@
+# frp 服务端配置模板 (放在你的 VPS 上，启动命令: ./frps -c frps.toml)
+# 如果你更习惯用 frp 直接把 Mac 本地的 9787 端口映射到 VPS，可以使用此方案替代 relay-server
+
+bindPort = 7000
+auth.method = "token"
+auth.token = "CHANGE_ME_TO_A_STRONG_FRP_TOKEN"

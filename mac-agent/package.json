@@ -1,0 +1,15 @@
+{
+  "name": "mac-remote-agent",
+  "version": "1.0.0",
+  "description": "macOS remote control host agent (ScreenCaptureKit + CGEvent)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:native": "./build-native.sh",
+    "start": "node index.js",
+    "grant": "node index.js --grant"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

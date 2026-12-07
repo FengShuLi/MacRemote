@@ -1,0 +1,15 @@
+# frp 客户端配置模板 (放在你的 Mac 上，启动命令: ./frpc -c frpc.toml)
+# 将 Mac 端 mac-agent 的本地端口 9787 映射到 VPS 的公网 9787 端口
+# 手机 App 中选择「直连模式」填写 ws://你的VPS_IP:9787/ws 即可跨局域网操控
+
+serverAddr = "YOUR_VPS_IP"
+serverPort = 7000
+auth.method = "token"
+auth.token = "CHANGE_ME_TO_A_STRONG_FRP_TOKEN"
+
+[[proxies]]
+name = "mac-remote-ws"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 9787
+remotePort = 9787

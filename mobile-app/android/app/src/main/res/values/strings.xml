@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MacRemote</string>
+    <string name="title_activity_main">MacRemote</string>
+    <string name="package_name">com.macremote.app</string>
+    <string name="custom_url_scheme">com.macremote.app</string>
+</resources>

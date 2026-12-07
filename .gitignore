@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Local secrets & runtime configs (never commit!)
+mac-agent/config.json
+.env
+.env.*
+
+# Native build outputs & binaries
+mac-agent/bin/
+mobile-app/dist/
+releases/
+
+# macOS / Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dmg
+
+# Android / Gradle
+mobile-app/android/.gradle/
+mobile-app/android/build/
+mobile-app/android/app/build/
+mobile-app/android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Logs
+*.log
+npm-debug.log*

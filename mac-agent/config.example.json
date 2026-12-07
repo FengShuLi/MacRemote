@@ -1,0 +1,12 @@
+{
+  "relayUrl": "",
+  "relaySecret": "",
+  "deviceId": "my-mac",
+  "password": "change-me-1234",
+  "localPort": 9787,
+  "stream": {
+    "fps": 15,
+    "maxWidth": 1280,
+    "quality": 0.55
+  }
+}

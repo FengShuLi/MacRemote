@@ -1,0 +1,13 @@
+{
+  "name": "mac-remote-relay",
+  "version": "1.0.0",
+  "description": "Lightweight WebSocket relay server for Mac Remote Control",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
